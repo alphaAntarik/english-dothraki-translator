@@ -1,0 +1,6 @@
+.env
+logs
+translator_venv
+.vscode
+data
+artifacrs
